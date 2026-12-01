@@ -60,7 +60,7 @@ Aktuelle Version: `0.0.2`
  
 ## Dateiformat
  
-Bretter werden als `.ntboard` gespeichert: ein Header mit Versionskennung, dahinter komprimierte Binärdaten (bincode + zlib)
+Bretter werden als `.ntboard` gespeichert: ein Header mit Versionskennung, dahinter komprimierte Binärdaten
 > Eine ältere Notox-Version kann Dateien neuerer Formate nicht öffnen
  
 Die Einstellungen (Farbdesign, Modus, Rasterfang, zuletzt geöffnete Bretter) liegen als `config.json` im Konfigurationsordner des Betriebssystems unter `notox`.
