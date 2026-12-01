@@ -62,11 +62,3 @@ Aktuelle Version: `0.0.2`
  
 Bretter werden als `.ntboard` gespeichert: ein Header mit Versionskennung, dahinter komprimierte Binärdaten
 > Eine ältere Notox-Version kann Dateien neuerer Formate nicht öffnen
- 
-Die Einstellungen (Farbdesign, Modus, Rasterfang, zuletzt geöffnete Bretter) liegen als `config.json` im Konfigurationsordner des Betriebssystems unter `notox`.
- 
-Eine `.ntboard`-Datei kann auch als Startargument übergeben werden:
- 
-```
-notox.exe pfad/zum/brett.ntboard
-```
