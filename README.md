@@ -24,3 +24,49 @@ Aktuelle Version: `0.0.2`
 | Mausrad | Zoom (über einer Karte scrollt es deren Inhalt) |
  
 `Strg` + `C`, `V` und `Z` wirken auf Einträge, solange kein Textfeld aktiv ist. In einem Textfeld gelten sie für den Text.
+
+---
+ 
+## Funktionen
+ 
+### Einträge
+- **Notiz:** freier Text
+- **Todo-Liste:** Aufgaben mit Fortschrittsanzeige und Fälligkeitsdatum
+- **Bild:** PNG, JPEG und WebP
+- **Codeblock:** reiner Text zum Zwischenspeichern und Kopieren, mit Monospace-Schrift und Kopieren-Button. Der Inhalt wird weder ausgeführt noch ausgewertet.
+- **Tabelle:** Zeilen und Spalten frei erweiterbar, die erste Zeile ist die Kopfzeile
+- **Ordner:** fasst mehrere Einträge unter einer Überschrift zusammen. Einträge lassen sich per Drag & Drop hineinziehen und im Ordner öffnen, ein Zurück-Button führt zum Ordner.
+
+### Ordnung auf dem Brett
+- Freies Verschieben und Skalieren der Karten, optional mit **Rasterfang**
+- **Kartenfarben** (8 Farben, Rechtsklick auf die Karte)
+- **Tags** (Rechtsklick auf die Karte)
+- **Fäden** zwischen Karten, die anderen Karten ausweichen
+- **Suche** mit Trefferhervorhebung. `#tag` durchsucht nur die Tags.
+- **Minimap**, Zoom und „Alles zeigen“
+- **Vollbildansicht** für jeden Eintrag
+- **Papierkorb** zum Wiederherstellen gelöschter Einträge
+
+### Komfort
+- **Tabs** und ein **Startbildschirm** mit der Liste der zuletzt geöffneten Bretter
+- **Rückgängig / Wiederholen** (bis zu 100 Schritte pro Tab)
+- **Rückfrage** vor dem Schließen bei ungespeicherten Änderungen
+- **Kopieren und Einfügen** ganzer Einträge, auch von Ordnern samt Inhalt
+- **Mehrere Fenster**, jedes Fenster ist ein eigener Prozess
+- **Export** als Markdown oder PDF
+- **10 Farbdesigns**, jeweils in hellem und dunklem Modus
+
+---
+ 
+## Dateiformat
+ 
+Bretter werden als `.ntboard` gespeichert: ein Header mit Versionskennung, dahinter komprimierte Binärdaten (bincode + zlib)
+> Eine ältere Notox-Version kann Dateien neuerer Formate nicht öffnen
+ 
+Die Einstellungen (Farbdesign, Modus, Rasterfang, zuletzt geöffnete Bretter) liegen als `config.json` im Konfigurationsordner des Betriebssystems unter `notox`.
+ 
+Eine `.ntboard`-Datei kann auch als Startargument übergeben werden:
+ 
+```
+notox.exe pfad/zum/brett.ntboard
+```
