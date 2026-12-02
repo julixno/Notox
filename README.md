@@ -6,7 +6,13 @@ Notox ist ein Notizbrett für den Desktop. Du legst Karten frei auf einer unendl
  
 Aktuelle Version: `0.0.2`
 
-[Download](https://github.com/julixno/Notox/releases/tag/Notox)
+[![Download](https://img.shields.io/badge/Download-green?style=for-the-badge&logo=github)](https://github.com/julixno/Notox/releases/tag/Notox)
+
+| Screenschots |
+| --- |
+| ![](screenshots/start.png) |
+| ![](screenshots/einstellungen.png) |
+| ![](screenshots/beispiel.png) | 
 
 ---
  
@@ -26,7 +32,7 @@ Aktuelle Version: `0.0.2`
 `Strg` + `C`, `V` und `Z` wirken auf Einträge, solange kein Textfeld aktiv ist. In einem Textfeld gelten sie für den Text.
 
 ---
- 
+
 ## Funktionen
  
 ### Einträge
@@ -62,3 +68,11 @@ Aktuelle Version: `0.0.2`
  
 Bretter werden als `.ntboard` gespeichert: ein Header mit Versionskennung, dahinter komprimierte Binärdaten
 > Eine ältere Notox-Version kann Dateien neuerer Formate nicht öffnen
+
+---
+
+## Entwicklung Historie
+| Version | Fortschritt |
+|--- | --- |
+| 0.0.2 | Erste veröffentlichte Version |
+| 0.0.1 | Der Anfang |
