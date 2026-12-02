@@ -8,7 +8,7 @@ Aktuelle Version: `0.0.2`
 
 [![Download](https://img.shields.io/badge/Download-green?style=for-the-badge&logo=github)](https://github.com/julixno/Notox/releases/tag/Notox)
 
-| Screenschots |
+| Screenshots |
 | --- |
 | ![](screenshots/start.png) |
 | ![](screenshots/einstellungen.png) |
